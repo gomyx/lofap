@@ -1,0 +1,5 @@
+{
+  "name": "lofap",
+  "version": "0.1.0",
+  "description": "lofap - indent audit for YAML documents, in TypeScript"
+}
